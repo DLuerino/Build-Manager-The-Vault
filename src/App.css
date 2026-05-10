@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-diablo-red: #8b0000;
+  --color-warframe-blue: #00d2ff;
+}
+
+:root {
+  background-color: #050505;
+  color-scheme: dark;
+}
+
+@layer components {
+  .gamer-card {
+    @apply relative overflow-hidden bg-black/40 backdrop-blur-md border border-white/10 rounded-lg transition-all duration-300 hover:scale-[1.02] hover:border-white/30;
+  }
+  
+  .diablo-glow:hover {
+    box-shadow: 0 0 20px rgba(139, 0, 0, 0.4);
+  }
+  
+  .warframe-glow:hover {
+    box-shadow: 0 0 20px rgba(0, 210, 255, 0.4);
+  }
+}
